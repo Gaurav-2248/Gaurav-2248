@@ -143,13 +143,6 @@ I'm a passionate **DevOps Engineer** based in **Pune, Maharashtra**, specializin
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gaurav-2248&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub Trophies"/>
-</p>
-
----
 
 ## 🎓 Certifications
 
