@@ -32,6 +32,9 @@ I'm a passionate **DevOps Engineer** specializing in cloud infrastructure, CI/CD
 ![](https://nirzak-streak-stats.vercel.app/?user=Gaurav-2248&theme=default_repocard&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav-2248&theme=default_repocard&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
+## 📈 GitHub Activity Graph
+![](https://github-readme-activity-graph.vercel.app/graph?username=Gaurav-2248&theme=react-dark&hide_border=false&area=true)
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Gaurav-2248&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
